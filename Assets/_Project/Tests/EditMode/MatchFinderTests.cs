@@ -313,6 +313,21 @@ public class MatchFinderTests
         Assert.AreEqual(7, m[0].Cells.Count);
     }
 
+    [Test]
+    public void VerticalJoinsTwoHorizontals_OneMatch()
+    {
+        var m = Find(
+            "......",
+            "RRR...",
+            "..R...",
+            "..R...",
+            "RRR...",
+            "......",
+            "......");
+        Assert.AreEqual(1, m.Count);
+        Assert.AreEqual(8, m[0].Cells.Count);
+    }
+
     static bool ContainsCell(Match match, int x, int y)
     {
         foreach (Cell c in match.Cells)
