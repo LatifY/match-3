@@ -26,6 +26,13 @@ namespace Match3.Core
         {
             return GetCell(x, y) == TileType.None;
         }
+
+        public void Swap(Cell a, Cell b)
+        {
+            TileType tmp = GetCell(a.X, a.Y);
+            SetCell(a.X, a.Y, GetCell(b.X, b.Y));
+            SetCell(b.X, b.Y, tmp);
+        }
     }
 }
 
