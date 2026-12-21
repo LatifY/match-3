@@ -1,0 +1,18 @@
+{
+    "name": "Match3.View",
+    "rootNamespace": "",
+    "references": [
+        "GUID:37c9fb230710d4eff8520b9916389a55",
+        "GUID:bdc525b0f4b5a4046889883060f5b5ac",
+        "GUID:75469ad4d38634e559750d17036d5f7c"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
